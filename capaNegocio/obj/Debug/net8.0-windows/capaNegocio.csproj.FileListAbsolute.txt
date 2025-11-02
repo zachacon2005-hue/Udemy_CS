@@ -1,0 +1,17 @@
+C:\Users\Admin\source\repos\Udemy_CS\capaNegocio\bin\Debug\net8.0-windows\capaNegocio.deps.json
+C:\Users\Admin\source\repos\Udemy_CS\capaNegocio\bin\Debug\net8.0-windows\capaNegocio.dll
+C:\Users\Admin\source\repos\Udemy_CS\capaNegocio\bin\Debug\net8.0-windows\capaNegocio.pdb
+C:\Users\Admin\source\repos\Udemy_CS\capaNegocio\bin\Debug\net8.0-windows\capaDatos.dll
+C:\Users\Admin\source\repos\Udemy_CS\capaNegocio\bin\Debug\net8.0-windows\capaEntidad.dll
+C:\Users\Admin\source\repos\Udemy_CS\capaNegocio\bin\Debug\net8.0-windows\capaDatos.pdb
+C:\Users\Admin\source\repos\Udemy_CS\capaNegocio\bin\Debug\net8.0-windows\capaEntidad.pdb
+C:\Users\Admin\source\repos\Udemy_CS\capaNegocio\obj\Debug\net8.0-windows\capaNegocio.csproj.AssemblyReference.cache
+C:\Users\Admin\source\repos\Udemy_CS\capaNegocio\obj\Debug\net8.0-windows\capaNegocio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\Udemy_CS\capaNegocio\obj\Debug\net8.0-windows\capaNegocio.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\Udemy_CS\capaNegocio\obj\Debug\net8.0-windows\capaNegocio.AssemblyInfo.cs
+C:\Users\Admin\source\repos\Udemy_CS\capaNegocio\obj\Debug\net8.0-windows\capaNegocio.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\Udemy_CS\capaNegocio\obj\Debug\net8.0-windows\capaNego.836DF9B9.Up2Date
+C:\Users\Admin\source\repos\Udemy_CS\capaNegocio\obj\Debug\net8.0-windows\capaNegocio.dll
+C:\Users\Admin\source\repos\Udemy_CS\capaNegocio\obj\Debug\net8.0-windows\refint\capaNegocio.dll
+C:\Users\Admin\source\repos\Udemy_CS\capaNegocio\obj\Debug\net8.0-windows\capaNegocio.pdb
+C:\Users\Admin\source\repos\Udemy_CS\capaNegocio\obj\Debug\net8.0-windows\ref\capaNegocio.dll
